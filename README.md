@@ -29,7 +29,7 @@ The first three rows link the individual demonstrations in **Figure 1** to the c
 
 *Figure 14, row 4. “A person swings both arms back and jumps forward, landing on both feet.”*
 
-**Reading the comparisons.** These clips are curated examples, not estimates of average performance. Each video shows the prompt above the characters. All sequences start together; shorter sequences hold their final pose until the longest one ends. The GeoDC-Motion knee hug in row 3 reuses the edited demonstration from Figure 1c, not an unmodified model output. The overhead carry shows body motion only; the box is not rendered.
+
 
 <details>
 <summary>Text prompts for all six comparisons</summary>
