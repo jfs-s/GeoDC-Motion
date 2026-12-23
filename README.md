@@ -63,8 +63,4 @@ With interleaved scanning, the root moves 0.64 m forward in the first 1.6 s. The
 
 > a person performs three jumping jacks.
 
-Compare **no coupling**, **decoupled rotation and translation**, and the **full model**. Solid lines show directly predicted joint positions. Dashed gray lines show positions reconstructed from the predicted rotations using forward kinematics (FK). At each frame, the plot reports the mean 3D distance between corresponding positions across the 21 non-root joints, in millimeters. Lower values indicate closer agreement between the two predictions, not distance to a ground-truth motion.
-
-## Availability
-
-This [repository](https://github.com/jfs-s/GeoDC-Motion) contains visualizations only. Source code and model weights are not included. The full-resolution MP4s run at 20 frames per second. If a video does not play in the browser, download the MP4 from its file page.
+Compare **no coupling**, **decoupled rotation and translation**, and the **full model**. Solid lines show directly predicted joint positions. Dashed gray lines show positions reconstructed from the predicted rotations using forward kinematics (FK). At each frame, the plot reports the mean 3D distance between corresponding positions across the 21 non-root joints, in millimeters.
