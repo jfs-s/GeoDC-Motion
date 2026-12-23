@@ -49,7 +49,7 @@ These videos animate the joint sequences used in the paper. The moving markers o
 
 | [Figure 11 · Scan strategies · 4.4 s](videos/fig11-scan-strategies.mp4) | [Figure 13 · Full-body consistency · 3.8 s](videos/fig13-jumping-jacks-fk.mp4) |
 | :---: | :---: |
-| [![Three scan strategies at 3.00 seconds.](previews/fig11-scan-strategies.png)](videos/fig11-scan-strategies.mp4) | [![Direct and reconstructed skeletons at frame 53.](previews/fig13-jumping-jacks-fk.png)](videos/fig13-jumping-jacks-fk.mp4) |
+| [![Scan strategies](previews/fig11-scan-strategies.gif)](videos/fig11-scan-strategies.mp4) | [![Full-body consistency](previews/fig13-jumping-jacks-fk.gif)](videos/fig13-jumping-jacks-fk.mp4) |
 
 ### Figure 11 · Stepping forward before reaching down
 
