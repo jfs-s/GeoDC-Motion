@@ -2,7 +2,7 @@
 
 **Geometry-Aware Decomposition and Collaborative Modeling for Text-to-Motion Generation**
 
-[All six comparisons · MP4, 35.4 s](videos/fig14-all-comparisons.mp4) · [Individual motions](#motion-gallery) · [Ablation videos](#ablation-videos)
+
 
 ![Figure 1. A high kick illustrates geometry-aware dual-stream RVQ, a jumping half turn illustrates the interleaved bidirectional SSM, and a knee hug illustrates shared soft-screw coupling.](previews/fig01-method-overview.png)
 
