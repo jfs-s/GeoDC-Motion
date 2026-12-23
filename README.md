@@ -55,7 +55,7 @@ These videos animate the joint sequences used in the paper. The moving markers o
 
 > a person takes a step forward, squats down, places their right hand on the ground in front of them, moves their hand slightly counter clockwise then stands up.
 
-Compare **no scanning**, **separate scanning**, and **interleaved scanning** in the state space model (SSM). Blue and red show the person’s left and right limbs, respectively. A ring marks the right wrist. The solid line tracks forward displacement of the root joint from its starting position. The dashed line tracks right wrist height above the floor. The three examples use the same prompt. The interleaved example uses a different random seed from the other two.
+Compare **no scanning**, **separate scanning**, and **interleaved scanning** in the state space model (SSM). Blue and red show the person’s left and right limbs, respectively. A ring marks the right wrist. The solid line tracks forward displacement of the root joint from its starting position. The dashed line tracks right wrist height above the floor. The three examples use the same prompt.
 
 With interleaved scanning, the root moves 0.64 m forward in the first 1.6 s. The right wrist reaches its lowest point, 0.15 m above the floor, at 3.0 s. By 4.0 s, the person is standing again, facing roughly the original direction.
 
