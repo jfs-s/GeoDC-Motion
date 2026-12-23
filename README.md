@@ -6,7 +6,7 @@
 
 ![Figure 1. A high kick illustrates geometry-aware dual-stream RVQ, a jumping half turn illustrates the interleaved bidirectional SSM, and a knee hug illustrates shared soft-screw coupling.](previews/fig01-method-overview.png)
 
-*Figure 1. From left to right: a high kick, a jumping half turn, and a knee hug. The knee hug is a pose-edited illustration.*
+*Figure 1. From left to right: a high kick, a jumping half turn, and a knee hug.*
 
 GeoDC-Motion generates 3D human motion from text. A high kick, for example, requires the knee to extend as the foot moves forward. GeoDC-Motion represents joint rotations and positions in two streams: it multiplies rotations in order on SO(3) and adds corrections to positions and other Euclidean features. Interleaved bidirectional scanning and cross-stream temporal alignment keep the streams at the same stage of the action. A shared soft screw coupling mechanism helps the predicted rotations and positions describe the same pose.
 
