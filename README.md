@@ -160,7 +160,7 @@ All generation metrics are evaluated over 20 runs using fixed model checkpoints.
 | Multimodality pairs | 10 | 10 |
 | Initial evaluation seed | 3407 | 3407 |
 
-The HumanML3D evaluation uses the available motion–text pairs in our local dataset. Of the test split IDs, 1,360 were unavailable, including 1,355 mirrored motion IDs. After motion-length filtering, 3,215 samples remained, of which 3,200 were evaluated per run in complete retrieval groups. All HumanML3D generator ablations use the same available test set. Published baseline results are taken from their respective references unless otherwise specified.
+The HumanML3D evaluation uses the available motion–text pairs in our local dataset. All HumanML3D generator ablations use the same available test set. Published baseline results are taken from their respective references unless otherwise specified.
 
 ### Additional evaluation metrics
 
