@@ -131,7 +131,6 @@ The following settings are used to train the full generators on HumanML3D.
 | CTCA loss weight | 0.05 | 0.05 |
 | Random seed | 3407 | 3407 |
 
-Model checkpoints are selected according to validation FID. The full model contains approximately 59.53 million generator parameters, excluding the frozen motion tokenizer and CLIP text encoder.
 
 ### Inference settings
 
