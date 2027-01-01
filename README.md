@@ -14,7 +14,7 @@ GeoDC-Motion generates 3D human motion from text. A high kick, for example, requ
 
 ![Figure 1. From left to right: a forward high kick, a jumping half turn, and a two-handed knee hug.](previews/fig01-motion-examples.gif)
 
-The first three rows link the individual demonstrations in **Figure 1** to the corresponding comparisons in **Figure 14**. Each comparison shows **T2M-GPT**, **MLD**, **MotionDiffuse**, **MoMask**, and **GeoDC-Motion**, from left to right.
+The first three rows link the individual demonstrations in **Figure 1** to the corresponding comparisons in **Figure 14**. Each comparison shows **T2M-GPT**, **MLD**, **MMM**, **MoMask**, and **GeoDC-Motion**, from left to right.
 
 | Motion | Figure 1 | Figure 14 | What to look for |
 | :--- | :---: | :---: | :--- |
