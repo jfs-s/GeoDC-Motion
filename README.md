@@ -155,5 +155,3 @@ All generation metrics are evaluated over 20 runs using fixed model checkpoints.
 | Generations per prompt | 30 | 30 |
 | Multimodality pairs | 10 | 10 |
 | Initial evaluation seed | 3407 | 3407 |
-
-All HumanML3D generator ablations use the same available test set.
