@@ -2,9 +2,7 @@
 
 **Geometry-Aware Decomposition and Collaborative Modeling for Text-to-Motion Generation**
 
-
-
-![Figure 1. A high kick illustrates geometry-aware dual-stream RVQ, a jumping half turn illustrates the interleaved bidirectional SSM, and a knee hug illustrates shared soft-screw coupling.](previews/fig01-method-overview.png)
+![Figure 1. Geometry-aware motion decomposition, cross-stream temporal coordination, and shared-pose spatial coordination.](previews/fig01-method-overview.png)
 
 *Figure 1. From left to right: a high kick, a jumping half turn, and a knee hug.*
 
@@ -14,22 +12,22 @@ GeoDC-Motion generates 3D human motion from text. A high kick, for example, requ
 
 ![Figure 1. From left to right: a forward high kick, a jumping half turn, and a two-handed knee hug.](previews/fig01-motion-examples.gif)
 
-The first three rows link the individual demonstrations in **Figure 1** to the corresponding comparisons in **Figure 14**. Each comparison shows **T2M-GPT**, **MLD**, **MMM**, **MoMask**, and **GeoDC-Motion**, from left to right.
+The first three rows pair the motions in **Figure 1** with their five-method comparisons in **Figure 15**. Each comparison shows **T2M-GPT**, **MLD**, **MMM**, **MoMask**, and **GeoDC-Motion**, from left to right.
 
-| Motion | Figure 1 | Figure 14 | What to look for |
+[Watch all six Figure 15 comparisons (MP4, 35.4 s)](videos/fig15-all-comparisons.mp4)
+
+| Motion | Figure 1 | Figure 15 | What to look for |
 | :--- | :---: | :---: | :--- |
-| Forward high kick | [1a](videos/fig01a-high-kick.mp4) | [Row 1](videos/fig14-01-high-kick.mp4) | Does the lower leg extend forward after the knee rises? |
-| Jumping half turn | [1b](videos/fig01b-half-turn-jump.mp4) | [Row 2](videos/fig14-02-half-turn-jump.mp4) | Which way does the person face after landing? |
-| Two-handed knee hug | [1c](videos/fig01c-knee-hug.mp4) | [Row 3](videos/fig14-03-knee-hug.mp4) | Do both hands reach the raised right knee? |
-| Standing long jump | — | [Row 4](videos/fig14-04-standing-long-jump.mp4) | How does the arm swing change between takeoff and landing? |
-| Taekwondo spin kick | — | [Row 5](videos/fig14-05-taekwondo-spin-kick.mp4) | Does the torso turn as the kicking leg extends? |
-| Overhead carry | — | [Row 6](videos/fig14-06-overhead-carry.mp4) | Do the hands stay above the head while the person walks? |
+| Forward high kick | [1a](videos/fig01a-high-kick.mp4) | [Row 1](videos/fig15-01-high-kick.mp4) | Does the lower leg extend forward after the knee rises? |
+| Jumping half turn | [1b](videos/fig01b-half-turn-jump.mp4) | [Row 2](videos/fig15-02-half-turn-jump.mp4) | Which way does the person face after landing? |
+| Two-handed knee hug | [1c](videos/fig01c-knee-hug.mp4) | [Row 3](videos/fig15-03-knee-hug.mp4) | Do both hands reach the raised right knee? |
+| Standing long jump | — | [Row 4](videos/fig15-04-standing-long-jump.mp4) | How does the arm swing change between takeoff and landing? |
+| Taekwondo spin kick | — | [Row 5](videos/fig15-05-taekwondo-spin-kick.mp4) | Does the torso turn as the kicking leg extends? |
+| Overhead carry | — | [Row 6](videos/fig15-06-overhead-carry.mp4) | Do the hands stay above the head while the person walks? |
 
-[![Standing long jump: five methods shown side by side. Open the full-resolution MP4.](previews/fig14-standing-long-jump.gif)](previews/fig14-standing-long-jump.gif)
+[![Standing long jump: five methods shown side by side. Open the full-resolution MP4.](previews/fig15-standing-long-jump.gif)](videos/fig15-04-standing-long-jump.mp4)
 
 *Figure 15, row 4. “A person swings both arms back and jumps forward, landing on both feet.”*
-
-
 
 <details>
 <summary>Text prompts for all six comparisons</summary>
@@ -47,11 +45,11 @@ The first three rows link the individual demonstrations in **Figure 1** to the c
 
 These videos animate the joint sequences used in the paper. The moving markers on each plot identify the frame shown above it.
 
-| [Figure 11 · Scan strategies · 4.4 s](videos/fig11-scan-strategies.mp4) | [Figure 13 · Full-body consistency · 3.8 s](videos/fig13-jumping-jacks-fk.mp4) |
+| [Figure 12 · Scan strategies · 4.4 s](videos/fig12-scan-strategies.mp4) | [Figure 14 · Full-body consistency · 3.8 s](videos/fig14-jumping-jacks-fk.mp4) |
 | :---: | :---: |
-| [![Scan strategies](previews/fig11-scan-strategies.gif)](videos/fig11-scan-strategies.mp4) | [![Shared soft-screw coupling](previews/fig13-jumping-jacks-fk.gif)](videos/fig13-jumping-jacks-fk.mp4) |
+| [![Scan strategies](previews/fig12-scan-strategies.gif)](videos/fig12-scan-strategies.mp4) | [![Shared soft-screw coupling](previews/fig14-jumping-jacks-fk.gif)](videos/fig14-jumping-jacks-fk.mp4) |
 
-### Figure 11 · Stepping forward before reaching down
+### Figure 12 · Stepping forward before reaching down
 
 > a person takes a step forward, squats down, places their right hand on the ground in front of them, moves their hand slightly counter clockwise then stands up.
 
@@ -59,7 +57,7 @@ Compare **no scanning**, **separate scanning**, and **interleaved scanning** in 
 
 With interleaved scanning, the root moves 0.64 m forward in the first 1.6 s. The right wrist reaches its lowest point, 0.15 m above the floor, at 3.0 s. By 4.0 s, the person is standing again, facing roughly the original direction.
 
-### Figure 13 · Three jumping jacks
+### Figure 14 · Three jumping jacks
 
 > a person performs three jumping jacks.
 
@@ -131,7 +129,6 @@ The following settings are used to train the full generators on HumanML3D.
 | CTCA loss weight | 0.05 | 0.05 |
 | Random seed | 3407 | 3407 |
 
-
 ### Inference settings
 
 | Hyperparameter | Value |
@@ -168,3 +165,7 @@ All HumanML3D generator ablations use the same available test set.
 **Cross-stream temporal retrieval (Temporal Recall@1).** We construct a temporal similarity profile for each token using its cosine similarities to tokens at alternating temporal positions within the same stream. The centered and normalized profiles are matched across streams. A retrieval is successful when the highest-scoring candidate corresponds to the same temporal position as the query.
 
 **Forward kinematics consistency (FK error).** We measure the mean Euclidean distance between directly predicted joint positions and positions reconstructed from the predicted rotations through forward kinematics. The error is calculated over non-root joints and reported in millimeters.
+
+## Notes on the visual examples
+
+The examples in Figures 1 and 15 illustrate specific poses and motion phases. The GeoDC-Motion high kick and knee hug (Figure 15, rows 1 and 3) were manually adjusted and are excluded from performance comparisons. The GeoDC-Motion spin kick (row 5) was selected from multiple seeds based on frames 16–33. The MMM examples in rows 1, 2, 4, and 5 were selected to show a low kick, an incomplete half turn, a short jump, and limited leg extension, respectively. Rows 3 and 6 use the initial MMM samples. The clips start together, and shorter sequences hold their final pose. The box in row 6 is not rendered.
