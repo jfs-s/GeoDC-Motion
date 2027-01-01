@@ -157,11 +157,3 @@ All generation metrics are evaluated over 20 runs using fixed model checkpoints.
 | Initial evaluation seed | 3407 | 3407 |
 
 All HumanML3D generator ablations use the same available test set.
-
-### Additional evaluation metrics
-
-**Rotation neighborhood preservation (Recall@10).** For each evaluation run, we randomly extract one four-frame segment from each motion sequence. The nearest neighbor in the original rotation space is identified using squared chordal distance. Recall@10 measures how often this neighbor appears among the ten nearest neighbors retrieved in the quantized feature space. 
-
-**Cross-stream temporal retrieval (Temporal Recall@1).** We construct a temporal similarity profile for each token using its cosine similarities to tokens at alternating temporal positions within the same stream. The centered and normalized profiles are matched across streams. A retrieval is successful when the highest-scoring candidate corresponds to the same temporal position as the query.
-
-**Forward kinematics consistency (FK error).** We measure the mean Euclidean distance between directly predicted joint positions and positions reconstructed from the predicted rotations through forward kinematics. The error is calculated over non-root joints and reported in millimeters.
