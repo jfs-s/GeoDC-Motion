@@ -165,7 +165,3 @@ All HumanML3D generator ablations use the same available test set.
 **Cross-stream temporal retrieval (Temporal Recall@1).** We construct a temporal similarity profile for each token using its cosine similarities to tokens at alternating temporal positions within the same stream. The centered and normalized profiles are matched across streams. A retrieval is successful when the highest-scoring candidate corresponds to the same temporal position as the query.
 
 **Forward kinematics consistency (FK error).** We measure the mean Euclidean distance between directly predicted joint positions and positions reconstructed from the predicted rotations through forward kinematics. The error is calculated over non-root joints and reported in millimeters.
-
-## Notes on the visual examples
-
-The examples in Figures 1 and 15 illustrate specific poses and motion phases. The GeoDC-Motion high kick and knee hug (Figure 15, rows 1 and 3) were manually adjusted and are excluded from performance comparisons. The GeoDC-Motion spin kick (row 5) was selected from multiple seeds based on frames 16–33. The MMM examples in rows 1, 2, 4, and 5 were selected to show a low kick, an incomplete half turn, a short jump, and limited leg extension, respectively. Rows 3 and 6 use the initial MMM samples. The clips start together, and shorter sequences hold their final pose. The box in row 6 is not rendered.
