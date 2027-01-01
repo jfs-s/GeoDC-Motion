@@ -25,7 +25,7 @@ The first three rows link the individual demonstrations in **Figure 1** to the c
 | Taekwondo spin kick | — | [Row 5](videos/fig14-05-taekwondo-spin-kick.mp4) | Does the torso turn as the kicking leg extends? |
 | Overhead carry | — | [Row 6](videos/fig14-06-overhead-carry.mp4) | Do the hands stay above the head while the person walks? |
 
-[![Standing long jump: five methods shown side by side. Open the full-resolution MP4.](previews/fig14-standing-long-jump.gif)](videos/fig14-standing-long-jump.mp4)
+[![Standing long jump: five methods shown side by side. Open the full-resolution MP4.](previews/fig14-standing-long-jump.gif)](previews/fig14-standing-long-jump.gif)
 
 *Figure 15, row 4. “A person swings both arms back and jumps forward, landing on both feet.”*
 
